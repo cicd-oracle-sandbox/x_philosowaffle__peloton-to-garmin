@@ -1,0 +1,4 @@
+upstream: https://github.com/philosowaffle/peloton-to-garmin
+commit: 38265327fe5b5944522c34f73a1e0984bcd582cf
+license: GPL-3.0
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
